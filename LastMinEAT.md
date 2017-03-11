@@ -1,4 +1,4 @@
-Welcome! This project was done as a coding challenge for Accenture.
+Welcome! This project was done as a coding challenge.
 
 # Project Topic
 The challenge given was to build a mobile application to tackle the general wastage issue in Singapore. For the purpose of the project, I would be looking specifically at food wastage in Singapore.
